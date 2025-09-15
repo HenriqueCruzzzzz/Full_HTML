@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+
+<body>
+    <h1>Formulário</h1>
+    <form>
+<!--Legenda para nome-->
+        <label for="campo_nome">Nome:</label>
+        <input id="campo_nome" type="text" placeholder="Digite seu nome aqui" required>
+
+        <br><br>
+<!--Legenda para email-->
+        <label for="campo_email">E-mail:</label>
+        <input id="campo_email" type="email" placeholder="Digite um E-mail" required>
+
+        <br><br>
+<!--Legenda para senha-->
+        <label for="campo_senha">Senha:</label>
+        <input id="campo_senha" type="password" placeholder="Digite uma senha aqui" required>
+
+        <br><br>
+
+        <h2>Animal de estimação</h2>
+
+        <input type="radio" id="dog" name="animal" value="dog">
+        <label for="dog">Cachorro</label>
+
+        <br><br>
+
+        <input type="radio" id="cat" name="animal" value="cat">
+        <label for="cat">Gato</label>
+        
+        <br><br>
+
+        <input type="radio" id="bird" name="animal" value="bird">
+        <label for="bird">Passáro</label>
+
+        <br><br>
+        
+        <h2>Oque você tem em casa?</h2>
+
+        <input id="item1" type="checkbox" name="item1" value="TV">
+        <label for="TV">TV</label>
+        
+        <br><br>
+
+         <input id="item2" type="checkbox" name="item2" value="geladeira">
+        <label for="geladeira">Geladeira</label>
+
+        <br><br>
+
+         <input id="item3" type="checkbox" name="item3" value="notebook">
+        <label for="notebook">Notebook</label>
+
+        <br><br>
+
+        <h2>Escolha uma cor</h2>
+
+        <select name="cores">
+            <option selected disabled valeu="">Selecione uma cor</option>
+            <option valeu="vermelho">Vermelho</option>
+            <option valeu="azul">Azul</option>
+            <option valeu="preto">Preto</option>
+        </select>
+
+        <br><br>
+
+        <h2>Digite sua mensagem</h2>
+
+        <textarea name="mensagem" placeholder="Digite sua mensagem"rows="15" cols="55"></textarea>
+
+        <br><br>
+
+<!--Envio de formulário-->
+        <input type="submit" value="Enviar formulário">
+
+    </form>
+    
+    <br><br>
+
+     <button>Clique aqui</button>
+
+     <br><br>
+     <hr>
+
+    <a href="index.html">Voltar a principal</a>
+</body>
+
+</html>
